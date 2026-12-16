@@ -28,11 +28,7 @@ Currently, I'm expanding into **AI Engineering** — applying my systems backgro
 <img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/e8/f4/53/e8f453469a3ec97ecd354df465d73913.gif">
 
 ## 🔗 Connect with Me
-
 <p align="left">
-  <a href="https://leetcode.com/u/freaky_vishal/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
-  </a>
   <a href="https://github.com/mahotpal1" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -42,6 +38,14 @@ Currently, I'm expanding into **AI Engineering** — applying my systems backgro
   <a href="mailto:your.email@example.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <a href="https://leetcode.com/u/freaky_vishal/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" />
+  </a>
+</p>
+
+### 🏅 LeetCode Badges
+<p align="left">
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=freaky_vishal" alt="LeetCode Badges" />
 </p>
 
 ## 🛠️ Languages, Tools & Frameworks
