@@ -82,7 +82,7 @@ Currently, I'm expanding into **AI Engineering** — applying my systems backgro
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahotpal1&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahotpalvishal&theme=radical" alt="GitHub Streak" />
 </p>
 
 ---
